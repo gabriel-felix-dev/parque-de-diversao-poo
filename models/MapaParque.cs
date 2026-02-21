@@ -13,7 +13,11 @@ public class MapaParque
     {
         Console.WriteLine($"\nMapa do parque: \n");
         foreach (Atracao atracao in Atracoes)
-        {
+        {   
+            // Opção que tbm funciona:
+            
+            //Console.WriteLine($"Nome da atração: {atracao.Nome} | Altura mínima: {atracao.AlturaMinima} | Atração funcionando? {(atracao.ValidacaoStatusFuncionamento() ? "Sim" : "Nao")}");
+
             if (atracao is Carrossel carrossel)
                 Console.WriteLine($"Nome da atração: {carrossel.Nome} | Altura mínima: {carrossel.AlturaMinima} | Atração funcionando? {(carrossel.ValidacaoStatusFuncionamento() ? "Sim" : "Nao")}");
 
